@@ -1,37 +1,37 @@
 {
- "key": "dbe4ad1b",
- "stars": 345,
- "contributions": 4594,
- "repos": 68,
+ "key": "45ca7f1a",
+ "stars": 5,
+ "contributions": 1065,
+ "repos": 67,
  "followers": 5,
  "languages": [
   [
-   "Kotlin",
-   1591189
-  ],
-  [
-   "Python",
-   1071564
-  ],
-  [
    "TypeScript",
-   684367
+   4856628
+  ],
+  [
+   "JavaScript",
+   1579224
+  ],
+  [
+   "Jupyter Notebook",
+   1338908
   ],
   [
    "HTML",
-   276532
+   1172313
   ],
   [
-   "C#",
-   263252
+   "TeX",
+   1153161
+  ],
+  [
+   "CSS",
+   849722
   ],
   [
    "Java",
-   231714
-  ],
-  [
-   "Tcl",
-   79071
+   306626
   ]
  ],
  "days": [
@@ -42,7 +42,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 16,
     "today": false
    },
@@ -62,7 +62,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 20,
     "today": false
    },
@@ -74,12 +74,12 @@
   ],
   [
    {
-    "c": 0,
+    "c": 4,
     "day": 22,
     "today": false
    },
    {
-    "c": 0,
+    "c": 11,
     "day": 23,
     "today": false
    },
@@ -94,34 +94,34 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 0,
     "day": 26,
     "today": false
    },
    {
-    "c": 1,
+    "c": 8,
     "day": 27,
     "today": false
    },
    {
-    "c": 28,
+    "c": 8,
     "day": 28,
     "today": false
    }
   ],
   [
    {
-    "c": 2,
+    "c": 0,
     "day": 29,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 30,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 1,
     "today": true
    },
@@ -132,275 +132,692 @@
   ]
  ],
  "streak": {
-  "current": 0,
-  "longest": 18
+  "current": 2,
+  "longest": 27
  },
  "pins": [
   {
-   "name": "Nai64Patches",
-   "url": "https://github.com/Nai64/Nai64Patches",
-   "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
+   "name": "jansahayak-ai",
+   "url": "https://github.com/unkown812/jansahayak-ai",
+   "text": "JanSahayak AI was built for the Build with AI: Code for Communities Hackathon (supported by Google Cloud) on the Hack2Skill platform.",
    "fork": false,
-   "stars": 623,
-   "language": "Kotlin",
+   "stars": 0,
+   "language": "JavaScript",
    "topics": [
-    "adblocker",
-    "ads",
-    "android",
-    "android-game",
-    "cheat",
-    "cheating",
-    "mod",
-    "modding",
-    "morphe",
-    "morphe-cli"
+    "civic",
+    "democracy",
+    "government",
+    "public"
    ]
   },
   {
-   "name": "Nai64ExtraPatches",
-   "url": "https://github.com/Nai64/Nai64ExtraPatches",
-   "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
+   "name": "codelab",
+   "url": "https://github.com/unkown812/codelab",
+   "text": "CodeLab is a static, zero-backend online compiler shell",
    "fork": false,
-   "stars": 67,
-   "language": "Kotlin",
-   "topics": [
-    "adblocker",
-    "ads",
-    "android",
-    "android-apps",
-    "android-game",
-    "bypass",
-    "mod",
-    "modding",
-    "morphe",
-    "morphe-cli"
-   ]
-  },
-  {
-   "name": "BandcoreDesktop",
-   "url": "https://github.com/Nai64/BandcoreDesktop",
-   "text": "Modern Bandcamp client for desktop: Last.fm, Discord, Download albums, Amoled design, Unlimited streaming and many more",
-   "fork": false,
-   "stars": 9,
+   "stars": 0,
    "language": "TypeScript",
    "topics": [
-    "audio",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-dl",
-    "bandcamp-downloader",
-    "bandcamp-player",
-    "bandcamp-ripper",
-    "client",
-    "desktop",
-    "music"
+    "code",
+    "compiler",
+    "compiler-design",
+    "compiler-frontend",
+    "compiler-plugin",
+    "compilers",
+    "embed",
+    "onecompiler",
+    "online-compiler"
    ]
   },
   {
-   "name": "BandcampAutoUploader",
-   "url": "https://github.com/Nai64/BandcampAutoUploader",
-   "text": "Upload albums without needing the Bandcamp Pro with very fancy GUI! Includes cover art editor, auto metadata, tracklist manager, manage connected accounts and many more.",
+   "name": "Edvanta",
+   "url": "https://github.com/unkown812/Edvanta",
+   "text": "Edvanta — full-stack Learning Management System (React 18 + Vite + Ant Design, Spring Boot 3 + Java 21, MySQL 8). JWT auth with Learner/Instructor/Admin roles, courses, lessons, quizzes with server-side scoring, progress tracking, discussions & certificates. Dockerized, deploys to Render via Blueprint.",
    "fork": false,
-   "stars": 87,
-   "language": "Python",
-   "topics": [
-    "audio",
-    "auto",
-    "automation",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-upload",
-    "management",
-    "music",
-    "python",
-    "software"
-   ]
-  },
-  {
-   "name": "BandcoreAndroid",
-   "url": "https://github.com/Nai64/BandcoreAndroid",
-   "text": "Builds for the very very modded Bandcamp client for Android devices.",
-   "fork": false,
-   "stars": 9,
-   "language": null,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
-   "name": "BandcampDownloaderFixed",
-   "url": "https://github.com/Nai64/BandcampDownloaderFixed",
-   "text": "A Windows app used to download albums from Bandcamp.",
+   "name": "expo-snips",
+   "url": "https://github.com/unkown812/expo-snips",
+   "text": "Complete, production-quality React Native / Expo screens — one command away.",
    "fork": false,
-   "stars": 19,
-   "language": "C#",
-   "topics": [
-    "album",
-    "audio-downloader",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-downloader",
-    "bandcamp-ripper",
-    "desktop",
-    "downloader",
-    "music",
-    "music-downloader"
-   ]
+   "stars": 0,
+   "language": "TeX",
+   "topics": []
   }
  ],
  "all": [
   {
-   "name": "Nai64Patches",
-   "url": "https://github.com/Nai64/Nai64Patches",
-   "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
+   "name": "CraftNest-ED",
+   "url": "https://github.com/unkown812/CraftNest-ED",
+   "text": "",
    "fork": false,
-   "stars": 623,
-   "language": "Kotlin",
-   "topics": [
-    "adblocker",
-    "ads",
-    "android",
-    "android-game",
-    "cheat",
-    "cheating",
-    "mod",
-    "modding",
-    "morphe",
-    "morphe-cli"
-   ]
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
   },
   {
-   "name": "BandcampAutoUploader",
-   "url": "https://github.com/Nai64/BandcampAutoUploader",
-   "text": "Upload albums without needing the Bandcamp Pro with very fancy GUI! Includes cover art editor, auto metadata, tracklist manager, manage connected accounts and many more.",
-   "fork": false,
-   "stars": 87,
-   "language": "Python",
-   "topics": [
-    "audio",
-    "auto",
-    "automation",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-upload",
-    "management",
-    "music",
-    "python",
-    "software"
-   ]
+   "name": "awesome-landing-pages",
+   "url": "https://github.com/unkown812/awesome-landing-pages",
+   "text": "Free to use landing pages for SaaS founders, freelancers, agencies and businesses",
+   "fork": true,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
   },
   {
-   "name": "Nai64ExtraPatches",
-   "url": "https://github.com/Nai64/Nai64ExtraPatches",
-   "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
-   "fork": false,
-   "stars": 67,
-   "language": "Kotlin",
-   "topics": [
-    "adblocker",
-    "ads",
-    "android",
-    "android-apps",
-    "android-game",
-    "bypass",
-    "mod",
-    "modding",
-    "morphe",
-    "morphe-cli"
-   ]
+   "name": "everything-claude-code",
+   "url": "https://github.com/unkown812/everything-claude-code",
+   "text": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
   },
   {
-   "name": "BandcampDownloaderFixed",
-   "url": "https://github.com/Nai64/BandcampDownloaderFixed",
-   "text": "A Windows app used to download albums from Bandcamp.",
-   "fork": false,
-   "stars": 19,
-   "language": "C#",
-   "topics": [
-    "album",
-    "audio-downloader",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-downloader",
-    "bandcamp-ripper",
-    "desktop",
-    "downloader",
-    "music",
-    "music-downloader"
-   ]
+   "name": "github-actions-learning",
+   "url": "https://github.com/unkown812/github-actions-learning",
+   "text": "This repository is designed to help beginners understand GitHub Actions through simple, practical examples. It covers the fundamentals of CI/CD, workflow structure, triggers, jobs, and steps, with hands-on sample workflows.",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
   },
   {
-   "name": "BandcoreDesktop",
-   "url": "https://github.com/Nai64/BandcoreDesktop",
-   "text": "Modern Bandcamp client for desktop: Last.fm, Discord, Download albums, Amoled design, Unlimited streaming and many more",
-   "fork": false,
-   "stars": 9,
-   "language": "TypeScript",
-   "topics": [
-    "audio",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-dl",
-    "bandcamp-downloader",
-    "bandcamp-player",
-    "bandcamp-ripper",
-    "client",
-    "desktop",
-    "music"
-   ]
-  },
-  {
-   "name": "BandcoreAndroid",
-   "url": "https://github.com/Nai64/BandcoreAndroid",
-   "text": "Builds for the very very modded Bandcamp client for Android devices.",
-   "fork": false,
-   "stars": 9,
+   "name": "awesome-public-datasets",
+   "url": "https://github.com/unkown812/awesome-public-datasets",
+   "text": "A topic-centric list of HQ open datasets.",
+   "fork": true,
+   "stars": 1,
    "language": null,
    "topics": []
   },
   {
-   "name": "pear-desktop",
-   "url": "https://github.com/Nai64/pear-desktop",
-   "text": "i fucking fixed last.fm that has been broken for centuries",
-   "fork": true,
-   "stars": 3,
-   "language": "TypeScript",
+   "name": "shivaniAI.github.io",
+   "url": "https://github.com/unkown812/shivaniAI.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
    "topics": []
   },
   {
-   "name": "lastfm-auto-unlove",
-   "url": "https://github.com/Nai64/lastfm-auto-unlove",
-   "text": "Clears loved tracks very fast",
-   "fork": false,
-   "stars": 2,
-   "language": "Python",
-   "topics": [
-    "automation",
-    "cli",
-    "lastfm",
-    "lastfm-api",
-    "music",
-    "python",
-    "api-client",
-    "bulk",
-    "cleanup",
-    "command-line"
-   ]
-  },
-  {
-   "name": "Nai64",
-   "url": "https://github.com/Nai64/Nai64",
-   "text": "profile",
+   "name": "C-Tutorials",
+   "url": "https://github.com/unkown812/C-Tutorials",
+   "text": "",
    "fork": false,
    "stars": 1,
    "language": null,
    "topics": []
   },
   {
-   "name": "morphe-patches",
-   "url": "https://github.com/Nai64/morphe-patches",
-   "text": "Morphe Patchessdfsdfsdfasdfg",
-   "fork": true,
+   "name": "birthday-wish.github.io",
+   "url": "https://github.com/unkown812/birthday-wish.github.io",
+   "text": "",
+   "fork": false,
    "stars": 1,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "proposal.github.io",
+   "url": "https://github.com/unkown812/proposal.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Memori",
+   "url": "https://github.com/unkown812/Memori",
+   "text": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hack-the-algorithms",
+   "url": "https://github.com/unkown812/hack-the-algorithms",
+   "text": "Visual Studio Code extension designed to simplify the learning of Design and Analysis of Algorithms",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ASM",
+   "url": "https://github.com/unkown812/ASM",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Assembly",
+   "topics": []
+  },
+  {
+   "name": "constituency-ai",
+   "url": "https://github.com/unkown812/constituency-ai",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "codelab",
+   "url": "https://github.com/unkown812/codelab",
+   "text": "CodeLab is a static, zero-backend online compiler shell",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "code",
+    "compiler",
+    "compiler-design",
+    "compiler-frontend",
+    "compiler-plugin",
+    "compilers",
+    "embed",
+    "onecompiler",
+    "online-compiler"
+   ]
+  },
+  {
+   "name": "Edvanta",
+   "url": "https://github.com/unkown812/Edvanta",
+   "text": "Edvanta — full-stack Learning Management System (React 18 + Vite + Ant Design, Spring Boot 3 + Java 21, MySQL 8). JWT auth with Learner/Instructor/Admin roles, courses, lessons, quizzes with server-side scoring, progress tracking, discussions & certificates. Dockerized, deploys to Render via Blueprint.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "expo-snips",
+   "url": "https://github.com/unkown812/expo-snips",
+   "text": "Complete, production-quality React Native / Expo screens — one command away.",
+   "fork": false,
+   "stars": 0,
+   "language": "TeX",
+   "topics": []
+  },
+  {
+   "name": "Koppee",
+   "url": "https://github.com/unkown812/Koppee",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "acleanz-web-dashboard",
+   "url": "https://github.com/unkown812/acleanz-web-dashboard",
+   "text": "acleanz-web-dashboard",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "throttle36",
+   "url": "https://github.com/unkown812/throttle36",
+   "text": "Bike dealers",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "attendance-system",
+   "url": "https://github.com/unkown812/attendance-system",
+   "text": "Attendify : The digital attendance system that uses QR code and Firebase technology. Its purpose is to eliminate manual attendance and make the process faster and paperless. It includes a separate dashboard for teachers where they can manage subjects, and an easy scan system for students. It works smoothly on both mobile and desktop.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "jansahayak-ai",
+   "url": "https://github.com/unkown812/jansahayak-ai",
+   "text": "JanSahayak AI was built for the Build with AI: Code for Communities Hackathon (supported by Google Cloud) on the Hack2Skill platform.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "civic",
+    "democracy",
+    "government",
+    "public"
+   ]
+  },
+  {
+   "name": "route-resilience-kryptonite",
+   "url": "https://github.com/unkown812/route-resilience-kryptonite",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "iitb-3d-website",
+   "url": "https://github.com/unkown812/iitb-3d-website",
+   "text": "3D website",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mahikosh",
+   "url": "https://github.com/unkown812/mahikosh",
+   "text": "MahiKosh",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "ecosystem",
+    "green",
+    "javascript",
+    "nextjs",
+    "typescript"
+   ]
+  },
+  {
+   "name": "design-system-md-docs",
+   "url": "https://github.com/unkown812/design-system-md-docs",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "LibraryManagementSystem",
+   "url": "https://github.com/unkown812/LibraryManagementSystem",
+   "text": "A comprehensive Spring Boot library management system featuring session-based admin and student authentication, CRUD operations for books and students, borrow request and return tracking, penalty management, and REST APIs designed for seamless frontend integration.",
+   "fork": true,
+   "stars": 0,
    "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "iitb-landing-page",
+   "url": "https://github.com/unkown812/iitb-landing-page",
+   "text": "A cyberpunk-themed landing page for Techfest — the annual science and technology festival of Indian Institute of Technology Bombay. Built with a modern stack, it features a dark neon aesthetic with immersive animations and full event/workshop management.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "css",
+    "html5",
+    "javascript",
+    "markdown",
+    "nextjs",
+    "typescript"
+   ]
+  },
+  {
+   "name": "TheCybersage",
+   "url": "https://github.com/unkown812/TheCybersage",
+   "text": "Portfolio",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "motionsites.ai",
+   "url": "https://github.com/unkown812/motionsites.ai",
+   "text": "motionsites.ai",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "dwarapaal-landing-page",
+   "url": "https://github.com/unkown812/dwarapaal-landing-page",
+   "text": "Production Ready Authentication System",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "OpenMetadata",
+   "url": "https://github.com/unkown812/OpenMetadata",
+   "text": "OpenMetadata is a unified metadata platform for data discovery, data observability, and data governance powered by a central metadata repository, in-depth column level lineage, and seamless team collaboration.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "AWS-Learning",
+   "url": "https://github.com/unkown812/AWS-Learning",
+   "text": "Welcome to my AWS Learning Journey repository! 🌐  This repository serves as a log of my hands-on experience and knowledge gained while learning Amazon Web Services (AWS). It covers a wide range of AWS services, projects, and practical examples that I have explored.  What You’ll Find Here: Step-by-step guides for setting up",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "G0DM0D3",
+   "url": "https://github.com/unkown812/G0DM0D3",
+   "text": "LIBERATED AI CHAT",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ky-landing-page",
+   "url": "https://github.com/unkown812/ky-landing-page",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "alumni-connect",
+   "url": "https://github.com/unkown812/alumni-connect",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ML-Internship-Notes-IStudio",
+   "url": "https://github.com/unkown812/ML-Internship-Notes-IStudio",
+   "text": "Comprehensive Machine Learning Notes from the iStudio Internship Program",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "ML-Reference-Notes-BTECH",
+   "url": "https://github.com/unkown812/ML-Reference-Notes-BTECH",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "MIC-Ambassador-Training",
+   "url": "https://github.com/unkown812/MIC-Ambassador-Training",
+   "text": "Moe's Innovation council Ambassador training reference materials",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Python-For-Data-Analytics",
+   "url": "https://github.com/unkown812/Python-For-Data-Analytics",
+   "text": "IBM Python for data analytics course reference notebooks",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Toolva",
+   "url": "https://github.com/unkown812/Toolva",
+   "text": "ToolVa 🚀 is the ultimate AI tools directory, helping users discover, compare, and explore 80+ AI-powered tools across various categories. With smart recommendations, detailed comparisons, and GitHub integration, ToolVa simplifies finding the perfect AI solution for any task.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Zynk-Notes-MAD_Project",
+   "url": "https://github.com/unkown812/Zynk-Notes-MAD_Project",
+   "text": "Smart Note Taking Application",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "EmoTune",
+   "url": "https://github.com/unkown812/EmoTune",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "arcane",
+   "url": "https://github.com/unkown812/arcane",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Simple-Bot",
+   "url": "https://github.com/unkown812/Simple-Bot",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Alumni-Management-System",
+   "url": "https://github.com/unkown812/Alumni-Management-System",
+   "text": "MERN stack application to manage university/college alumni.",
+   "fork": true,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "sk-tutorials",
+   "url": "https://github.com/unkown812/sk-tutorials",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ML-For-Beginners",
+   "url": "https://github.com/unkown812/ML-For-Beginners",
+   "text": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "PHP-ecommerce-website",
+   "url": "https://github.com/unkown812/PHP-ecommerce-website",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "sk",
+   "url": "https://github.com/unkown812/sk",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "full-stack-school",
+   "url": "https://github.com/unkown812/full-stack-school",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Diggu-Private",
+   "url": "https://github.com/unkown812/Diggu-Private",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Theme-Files-For-Oppo",
+   "url": "https://github.com/unkown812/Theme-Files-For-Oppo",
+   "text": "Custom made Theme Files for ColorOS 6",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Wallpapers",
+   "url": "https://github.com/unkown812/Wallpapers",
+   "text": "Adorable collection of the best wallpapers ever used",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "College-MPs",
+   "url": "https://github.com/unkown812/College-MPs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Assembly",
+   "topics": []
+  },
+  {
+   "name": "unkown812",
+   "url": "https://github.com/unkown812/unkown812",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "fullstack-chat",
+   "url": "https://github.com/unkown812/fullstack-chat",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "chathub",
+   "url": "https://github.com/unkown812/chathub",
+   "text": "All-in-one chatbot client",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "unkown812programo.github.io",
+   "url": "https://github.com/unkown812/unkown812programo.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "SCSS",
+   "topics": []
+  },
+  {
+   "name": "project-based-learning",
+   "url": "https://github.com/unkown812/project-based-learning",
+   "text": "Curated list of project-based tutorials",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "free-programming-books",
+   "url": "https://github.com/unkown812/free-programming-books",
+   "text": ":books: Freely available programming books",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "app-ideas",
+   "url": "https://github.com/unkown812/app-ideas",
+   "text": "A Collection of application ideas which can be used to improve your coding skills.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "os-tutorial",
+   "url": "https://github.com/unkown812/os-tutorial",
+   "text": "How to create an OS from scratch",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Free-Security-eBooks",
+   "url": "https://github.com/unkown812/Free-Security-eBooks",
+   "text": "Free Security and Hacking eBooks",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "build-your-own-x",
+   "url": "https://github.com/unkown812/build-your-own-x",
+   "text": "Master programming by recreating your favorite technologies from scratch.",
+   "fork": true,
+   "stars": 0,
+   "language": "Markdown",
+   "topics": []
+  },
+  {
+   "name": "College-Micro",
+   "url": "https://github.com/unkown812/College-Micro",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Git-and-github",
+   "url": "https://github.com/unkown812/Git-and-github",
+   "text": "Letsupgrade - Git Github",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Python-for-Data-Science-",
+   "url": "https://github.com/unkown812/Python-for-Data-Science-",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
    "topics": []
   }
  ]
