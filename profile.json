@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "login": "unkown812",
+  "seed": "#4285F4",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave"
+  ],
+  "hero": {
+    "greeting": "Hey, I'm",
+    "name": "Jay",
+    "subtitle": "Founder | Product Designer & Developer. Full Stack and Native Developer, Designer.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Mumbai"
+      },
+      {
+        "icon": "code",
+        "label": "React"
+      },
+      {
+        "icon": "android",
+        "label": "Android"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "code_xml",
+        "label": "Developer"
+      },
+      {
+        "icon": "palette",
+        "label": "Designer"
+      },
+      {
+        "icon": "group",
+        "label": "Ambassador @Google"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:htmx",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:android",
+            "label": "Android Studio"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "palette",
+            "label": "Design"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "jansahayak-ai",
+      "codelab",
+      "Edvanta",
+      "expo-snips"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/jayjogane"
+      },
+      {
+        "icon": "brand:linktree",
+        "url": "https://linktr.ee/unkown812"
+      },
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/unkown812"
+      },
+      {
+        "icon": "brand:lastdotfm",
+        "url": "https://last.fm/naisuk2i"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://canvasbuilds.co.in",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/unkown812?tab=repositories",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}

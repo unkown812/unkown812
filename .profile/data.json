@@ -1,0 +1,407 @@
+{
+ "key": "dbe4ad1b",
+ "stars": 345,
+ "contributions": 4594,
+ "repos": 68,
+ "followers": 5,
+ "languages": [
+  [
+   "Kotlin",
+   1591189
+  ],
+  [
+   "Python",
+   1071564
+  ],
+  [
+   "TypeScript",
+   684367
+  ],
+  [
+   "HTML",
+   276532
+  ],
+  [
+   "C#",
+   263252
+  ],
+  [
+   "Java",
+   231714
+  ],
+  [
+   "Tcl",
+   79071
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 28,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 2,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 18
+ },
+ "pins": [
+  {
+   "name": "Nai64Patches",
+   "url": "https://github.com/Nai64/Nai64Patches",
+   "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
+   "fork": false,
+   "stars": 623,
+   "language": "Kotlin",
+   "topics": [
+    "adblocker",
+    "ads",
+    "android",
+    "android-game",
+    "cheat",
+    "cheating",
+    "mod",
+    "modding",
+    "morphe",
+    "morphe-cli"
+   ]
+  },
+  {
+   "name": "Nai64ExtraPatches",
+   "url": "https://github.com/Nai64/Nai64ExtraPatches",
+   "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
+   "fork": false,
+   "stars": 67,
+   "language": "Kotlin",
+   "topics": [
+    "adblocker",
+    "ads",
+    "android",
+    "android-apps",
+    "android-game",
+    "bypass",
+    "mod",
+    "modding",
+    "morphe",
+    "morphe-cli"
+   ]
+  },
+  {
+   "name": "BandcoreDesktop",
+   "url": "https://github.com/Nai64/BandcoreDesktop",
+   "text": "Modern Bandcamp client for desktop: Last.fm, Discord, Download albums, Amoled design, Unlimited streaming and many more",
+   "fork": false,
+   "stars": 9,
+   "language": "TypeScript",
+   "topics": [
+    "audio",
+    "bandcamp",
+    "bandcamp-api",
+    "bandcamp-dl",
+    "bandcamp-downloader",
+    "bandcamp-player",
+    "bandcamp-ripper",
+    "client",
+    "desktop",
+    "music"
+   ]
+  },
+  {
+   "name": "BandcampAutoUploader",
+   "url": "https://github.com/Nai64/BandcampAutoUploader",
+   "text": "Upload albums without needing the Bandcamp Pro with very fancy GUI! Includes cover art editor, auto metadata, tracklist manager, manage connected accounts and many more.",
+   "fork": false,
+   "stars": 87,
+   "language": "Python",
+   "topics": [
+    "audio",
+    "auto",
+    "automation",
+    "bandcamp",
+    "bandcamp-api",
+    "bandcamp-upload",
+    "management",
+    "music",
+    "python",
+    "software"
+   ]
+  },
+  {
+   "name": "BandcoreAndroid",
+   "url": "https://github.com/Nai64/BandcoreAndroid",
+   "text": "Builds for the very very modded Bandcamp client for Android devices.",
+   "fork": false,
+   "stars": 9,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "BandcampDownloaderFixed",
+   "url": "https://github.com/Nai64/BandcampDownloaderFixed",
+   "text": "A Windows app used to download albums from Bandcamp.",
+   "fork": false,
+   "stars": 19,
+   "language": "C#",
+   "topics": [
+    "album",
+    "audio-downloader",
+    "bandcamp",
+    "bandcamp-api",
+    "bandcamp-downloader",
+    "bandcamp-ripper",
+    "desktop",
+    "downloader",
+    "music",
+    "music-downloader"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "Nai64Patches",
+   "url": "https://github.com/Nai64/Nai64Patches",
+   "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
+   "fork": false,
+   "stars": 623,
+   "language": "Kotlin",
+   "topics": [
+    "adblocker",
+    "ads",
+    "android",
+    "android-game",
+    "cheat",
+    "cheating",
+    "mod",
+    "modding",
+    "morphe",
+    "morphe-cli"
+   ]
+  },
+  {
+   "name": "BandcampAutoUploader",
+   "url": "https://github.com/Nai64/BandcampAutoUploader",
+   "text": "Upload albums without needing the Bandcamp Pro with very fancy GUI! Includes cover art editor, auto metadata, tracklist manager, manage connected accounts and many more.",
+   "fork": false,
+   "stars": 87,
+   "language": "Python",
+   "topics": [
+    "audio",
+    "auto",
+    "automation",
+    "bandcamp",
+    "bandcamp-api",
+    "bandcamp-upload",
+    "management",
+    "music",
+    "python",
+    "software"
+   ]
+  },
+  {
+   "name": "Nai64ExtraPatches",
+   "url": "https://github.com/Nai64/Nai64ExtraPatches",
+   "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
+   "fork": false,
+   "stars": 67,
+   "language": "Kotlin",
+   "topics": [
+    "adblocker",
+    "ads",
+    "android",
+    "android-apps",
+    "android-game",
+    "bypass",
+    "mod",
+    "modding",
+    "morphe",
+    "morphe-cli"
+   ]
+  },
+  {
+   "name": "BandcampDownloaderFixed",
+   "url": "https://github.com/Nai64/BandcampDownloaderFixed",
+   "text": "A Windows app used to download albums from Bandcamp.",
+   "fork": false,
+   "stars": 19,
+   "language": "C#",
+   "topics": [
+    "album",
+    "audio-downloader",
+    "bandcamp",
+    "bandcamp-api",
+    "bandcamp-downloader",
+    "bandcamp-ripper",
+    "desktop",
+    "downloader",
+    "music",
+    "music-downloader"
+   ]
+  },
+  {
+   "name": "BandcoreDesktop",
+   "url": "https://github.com/Nai64/BandcoreDesktop",
+   "text": "Modern Bandcamp client for desktop: Last.fm, Discord, Download albums, Amoled design, Unlimited streaming and many more",
+   "fork": false,
+   "stars": 9,
+   "language": "TypeScript",
+   "topics": [
+    "audio",
+    "bandcamp",
+    "bandcamp-api",
+    "bandcamp-dl",
+    "bandcamp-downloader",
+    "bandcamp-player",
+    "bandcamp-ripper",
+    "client",
+    "desktop",
+    "music"
+   ]
+  },
+  {
+   "name": "BandcoreAndroid",
+   "url": "https://github.com/Nai64/BandcoreAndroid",
+   "text": "Builds for the very very modded Bandcamp client for Android devices.",
+   "fork": false,
+   "stars": 9,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "pear-desktop",
+   "url": "https://github.com/Nai64/pear-desktop",
+   "text": "i fucking fixed last.fm that has been broken for centuries",
+   "fork": true,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "lastfm-auto-unlove",
+   "url": "https://github.com/Nai64/lastfm-auto-unlove",
+   "text": "Clears loved tracks very fast",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": [
+    "automation",
+    "cli",
+    "lastfm",
+    "lastfm-api",
+    "music",
+    "python",
+    "api-client",
+    "bulk",
+    "cleanup",
+    "command-line"
+   ]
+  },
+  {
+   "name": "Nai64",
+   "url": "https://github.com/Nai64/Nai64",
+   "text": "profile",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "morphe-patches",
+   "url": "https://github.com/Nai64/morphe-patches",
+   "text": "Morphe Patchessdfsdfsdfasdfg",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  }
+ ]
+}
