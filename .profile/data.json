@@ -1,7 +1,7 @@
 {
- "key": "45ca7f1a",
- "stars": 5,
- "contributions": 1065,
+ "key": "672a8fab",
+ "stars": 4,
+ "contributions": 1071,
  "repos": 67,
  "followers": 5,
  "languages": [
@@ -123,16 +123,20 @@
    {
     "c": 1,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 27
  },
  "pins": [
@@ -189,15 +193,6 @@
   }
  ],
  "all": [
-  {
-   "name": "CraftNest-ED",
-   "url": "https://github.com/unkown812/CraftNest-ED",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
-  },
   {
    "name": "awesome-landing-pages",
    "url": "https://github.com/unkown812/awesome-landing-pages",
@@ -277,6 +272,15 @@
    "fork": true,
    "stars": 0,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "CraftNest-ED",
+   "url": "https://github.com/unkown812/CraftNest-ED",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
