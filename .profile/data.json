@@ -1,17 +1,17 @@
 {
- "key": "672a8fab",
- "stars": 4,
- "contributions": 1071,
- "repos": 67,
- "followers": 5,
+ "key": "c73c9800",
+ "stars": 0,
+ "contributions": 1086,
+ "repos": 66,
+ "followers": 6,
  "languages": [
   [
    "TypeScript",
-   4856628
+   5000619
   ],
   [
    "JavaScript",
-   1579224
+   1579792
   ],
   [
    "Jupyter Notebook",
@@ -27,7 +27,7 @@
   ],
   [
    "CSS",
-   849722
+   857103
   ],
   [
    "Java",
@@ -121,22 +121,26 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 1,
     "today": false
    },
    {
-    "c": 6,
+    "c": 14,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 2,
   "longest": 27
  },
  "pins": [
@@ -203,75 +207,12 @@
    "topics": []
   },
   {
-   "name": "everything-claude-code",
-   "url": "https://github.com/unkown812/everything-claude-code",
-   "text": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "fork": true,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "github-actions-learning",
-   "url": "https://github.com/unkown812/github-actions-learning",
-   "text": "This repository is designed to help beginners understand GitHub Actions through simple, practical examples. It covers the fundamentals of CI/CD, workflow structure, triggers, jobs, and steps, with hands-on sample workflows.",
-   "fork": true,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "awesome-public-datasets",
-   "url": "https://github.com/unkown812/awesome-public-datasets",
-   "text": "A topic-centric list of HQ open datasets.",
-   "fork": true,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "shivaniAI.github.io",
-   "url": "https://github.com/unkown812/shivaniAI.github.io",
+   "name": "route-resilience",
+   "url": "https://github.com/unkown812/route-resilience",
    "text": "",
    "fork": false,
-   "stars": 1,
-   "language": "CSS",
-   "topics": []
-  },
-  {
-   "name": "C-Tutorials",
-   "url": "https://github.com/unkown812/C-Tutorials",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "birthday-wish.github.io",
-   "url": "https://github.com/unkown812/birthday-wish.github.io",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "CSS",
-   "topics": []
-  },
-  {
-   "name": "proposal.github.io",
-   "url": "https://github.com/unkown812/proposal.github.io",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "Memori",
-   "url": "https://github.com/unkown812/Memori",
-   "text": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises.",
-   "fork": true,
    "stars": 0,
-   "language": "Python",
+   "language": "TypeScript",
    "topics": []
   },
   {
@@ -398,15 +339,6 @@
    ]
   },
   {
-   "name": "route-resilience-kryptonite",
-   "url": "https://github.com/unkown812/route-resilience-kryptonite",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "iitb-3d-website",
    "url": "https://github.com/unkown812/iitb-3d-website",
    "text": "3D website",
@@ -528,6 +460,15 @@
    "topics": []
   },
   {
+   "name": "everything-claude-code",
+   "url": "https://github.com/unkown812/everything-claude-code",
+   "text": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "alumni-connect",
    "url": "https://github.com/unkown812/alumni-connect",
    "text": "",
@@ -561,6 +502,15 @@
    "fork": false,
    "stars": 0,
    "language": null,
+   "topics": []
+  },
+  {
+   "name": "github-actions-learning",
+   "url": "https://github.com/unkown812/github-actions-learning",
+   "text": "This repository is designed to help beginners understand GitHub Actions through simple, practical examples. It covers the fundamentals of CI/CD, workflow structure, triggers, jobs, and steps, with hands-on sample workflows.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
@@ -624,6 +574,15 @@
    "fork": true,
    "stars": 0,
    "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "awesome-public-datasets",
+   "url": "https://github.com/unkown812/awesome-public-datasets",
+   "text": "A topic-centric list of HQ open datasets.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
    "topics": []
   },
   {
@@ -726,12 +685,48 @@
    "topics": []
   },
   {
+   "name": "shivaniAI.github.io",
+   "url": "https://github.com/unkown812/shivaniAI.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
    "name": "chathub",
    "url": "https://github.com/unkown812/chathub",
    "text": "All-in-one chatbot client",
    "fork": true,
    "stars": 0,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "C-Tutorials",
+   "url": "https://github.com/unkown812/C-Tutorials",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "birthday-wish.github.io",
+   "url": "https://github.com/unkown812/birthday-wish.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "proposal.github.io",
+   "url": "https://github.com/unkown812/proposal.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
    "topics": []
   },
   {
