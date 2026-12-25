@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "unkown812",
-  "seed": "#4285F4",
-  "seedFromAvatar": true,
-  "scheme": "tonalSpot",
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
+  "scheme": "fidelity",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -17,27 +17,29 @@
     "wave",
     "buttons"
   ],
-  "hidden": [
-    "wave"
-  ],
+  "hidden": [],
   "hero": {
-    "greeting": "Hey, I'm",
-    "name": "Jay",
-    "subtitle": "Founder | Product Designer & Developer. Full Stack and Native Developer, Designer.",
+    "greeting": "Hi, I'm",
+    "name": "Jay Jogane",
+    "subtitle": "Digital Products with AI, Design & Code.",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "pill",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Mumbai"
+        "label": "Mumbai, India"
       },
       {
         "icon": "code",
-        "label": "React"
+        "label": "Tech & Design"
       },
       {
-        "icon": "android",
-        "label": "Android"
+        "icon": "star",
+        "label": "Founder @CanvasBuilds"
+      },
+      {
+        "icon": "star",
+        "label": "Ambassador @Google"
       }
     ]
   },
@@ -45,16 +47,24 @@
     "title": "About me",
     "items": [
       {
-        "icon": "code_xml",
-        "label": "Developer"
+        "icon": "person",
+        "label": "Developer and designer"
+      },
+      {
+        "icon": "code",
+        "label": "Design and Development"
+      },
+      {
+        "icon": "brand:google",
+        "label": "Ambassador @Google"
+      },
+      {
+        "icon": "favorite",
+        "label": "Founder @CanvasBuilds"
       },
       {
         "icon": "palette",
-        "label": "Designer"
-      },
-      {
-        "icon": "group",
-        "label": "Ambassador @Google"
+        "label": "Into Product Design"
       }
     ]
   },
@@ -65,28 +75,24 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:htmx",
-            "label": "HTML"
-          },
-          {
             "icon": "brand:typescript",
             "label": "TypeScript"
           },
           {
-            "icon": "brand:javascript",
-            "label": "JavaScript"
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:expo",
+            "label": "Expo"
           },
           {
             "icon": "brand:python",
             "label": "Python"
           },
           {
-            "icon": "brand:kotlin",
-            "label": "Kotlin"
-          },
-          {
-            "icon": "brand:cplusplus",
-            "label": "C++"
+            "icon": "brand:android",
+            "label": "Android"
           }
         ]
       },
@@ -94,16 +100,24 @@
         "title": "Tools",
         "items": [
           {
-            "icon": "brand:android",
-            "label": "Android Studio"
+            "icon": "brand:git",
+            "label": "Git"
           },
           {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
+            "icon": "brand:figma",
+            "label": "Figma"
           },
           {
-            "icon": "palette",
-            "label": "Design"
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
+            "icon": "brand:firebase",
+            "label": "Firebase"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
           }
         ]
       }
@@ -111,12 +125,7 @@
   },
   "projects": {
     "source": "pinned",
-    "repos": [
-      "jansahayak-ai",
-      "codelab",
-      "Edvanta",
-      "expo-snips"
-    ],
+    "repos": [],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -141,41 +150,52 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:x",
-        "url": "https://x.com/jayjogane"
-      },
-      {
-        "icon": "brand:linktree",
-        "url": "https://linktr.ee/unkown812"
-      },
-      {
         "icon": "brand:telegram",
         "url": "https://t.me/unkown812"
       },
       {
-        "icon": "brand:lastdotfm",
-        "url": "https://last.fm/naisuk2i"
+        "icon": "brand:discord",
+        "url": "https://discord.com/unkown812gaming"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/_canvasbuilds.official"
+      },
+      {
+        "icon": "code_xml",
+        "url": "https://canvasbuilds.co.in"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://jayjogane.official"
       }
     ],
-    "variant": "chip",
+    "variant": "icon",
     "fill": "tonal",
-    "card": true
+    "card": true,
+    "shape": "cookie"
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
-        "label": "My website",
-        "url": "https://canvasbuilds.co.in",
+        "label": "Canvasbuilds",
+        "url": "https:/canvasbuilds.co.in",
         "style": "filled"
       },
       {
         "icon": "book_2",
         "label": "All repositories",
-        "url": "https://github.com/unkown812?tab=repositories",
+        "url": "",
         "style": "tonal"
+      },
+      {
+        "icon": "link",
+        "label": "Portfolio",
+        "url": "https://jayjogane.cc.cd",
+        "style": "filled"
       }
     ],
-    "card": false
+    "card": true
   }
 }
