@@ -8,9 +8,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/unkown812/jansahayak-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jansahayak-ai-dark.svg"><img src="assets/project-jansahayak-ai-light.svg" width="49%" alt="jansahayak-ai"></picture></a>&nbsp;<a href="https://github.com/unkown812/codelab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-codelab-dark.svg"><img src="assets/project-codelab-light.svg" width="49%" alt="codelab"></picture></a>
+<a href="https://github.com/unkown812/jansahayak-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jansahayak-ai-dark.svg"><img src="assets/project-jansahayak-ai-light.svg" width="49%" alt="jansahayak-ai"></picture></a>&nbsp;<a href="https://github.com/unkown812/Edvanta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-edvanta-dark.svg"><img src="assets/project-edvanta-light.svg" width="49%" alt="Edvanta"></picture></a>
 
-<a href="https://github.com/unkown812/Edvanta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-edvanta-dark.svg"><img src="assets/project-edvanta-light.svg" width="49%" alt="Edvanta"></picture></a>&nbsp;<a href="https://github.com/unkown812/expo-snips"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-expo-snips-dark.svg"><img src="assets/project-expo-snips-light.svg" width="49%" alt="expo-snips"></picture></a>
+<a href="https://github.com/unkown812/expo-snips"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-expo-snips-dark.svg"><img src="assets/project-expo-snips-light.svg" width="49%" alt="expo-snips"></picture></a>&nbsp;<a href="https://github.com/unkown812/hack-the-algorithms"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hack-the-algorithms-dark.svg"><img src="assets/project-hack-the-algorithms-light.svg" width="49%" alt="hack-the-algorithms"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

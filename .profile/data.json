@@ -1,29 +1,29 @@
 {
- "key": "8933a883",
+ "key": "5e90a319",
  "stars": 0,
- "contributions": 1236,
+ "contributions": 1239,
  "repos": 67,
  "followers": 7,
  "languages": [
   [
    "TypeScript",
-   5352865
+   5367112
   ],
   [
    "JavaScript",
-   1580257
+   1580259
   ],
   [
    "Jupyter Notebook",
    1338908
   ],
   [
-   "HTML",
-   1172419
+   "TeX",
+   1338343
   ],
   [
-   "TeX",
-   1153161
+   "HTML",
+   1172419
   ],
   [
    "CSS",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 9,
+    "c": 12,
     "day": 27,
     "today": true
    },
@@ -143,25 +143,6 @@
    ]
   },
   {
-   "name": "codelab",
-   "url": "https://github.com/unkown812/codelab",
-   "text": "CodeLab is a static, zero-backend online compiler shell",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": [
-    "code",
-    "compiler",
-    "compiler-design",
-    "compiler-frontend",
-    "compiler-plugin",
-    "compilers",
-    "embed",
-    "onecompiler",
-    "online-compiler"
-   ]
-  },
-  {
    "name": "Edvanta",
    "url": "https://github.com/unkown812/Edvanta",
    "text": "Edvanta — full-stack Learning Management System (React 18 + Vite + Ant Design, Spring Boot 3 + Java 21, MySQL 8). JWT auth with Learner/Instructor/Admin roles, courses, lessons, quizzes with server-side scoring, progress tracking, discussions & certificates. Dockerized, deploys to Render via Blueprint.",
@@ -177,6 +158,15 @@
    "fork": false,
    "stars": 0,
    "language": "TeX",
+   "topics": []
+  },
+  {
+   "name": "hack-the-algorithms",
+   "url": "https://github.com/unkown812/hack-the-algorithms",
+   "text": "Visual Studio Code extension designed to simplify the learning of Design and Analysis of Algorithms",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   }
  ],
